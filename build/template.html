@@ -1168,6 +1168,7 @@ function renderBrowse(){
   } else if(sCat && !items.length && !q && !t){
     h += '<h3>'+esc(sCat)+' <span class="n">0</span></h3><p class="empty">'+(EMPTY_NOTE[sCat] || "Nothing confirmed for 2026 yet. Events get added here as soon as they post their dates.")+'</p>';
   } else h += section(sCat === "*" ? "Top picks" : (sCat || "Everything"), items, e => card(e));
+  if(sCat === "Lights") h += '<p class="note" style="margin-top:20px">Want even more lit-up houses? The <a href="https://www.pacificnwchristmaslights.com/complete-map/" target="_blank" rel="noopener">Pacific NW Christmas Lights map</a> has hundreds of home displays from BC to Portland, many with their own FM radio light shows. It is a labor of love by a local family, so give them a follow if you use it.</p>';
   $("#s-out").innerHTML = h;
   refreshButtons();
 }
